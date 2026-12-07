@@ -48,7 +48,7 @@ Terraform outputs the Container App FQDN on success:
 
 ```
 Outputs:
-fqdn = "ca-finetune-project-classifier-dev.<region>.azurecontainerapps.io"
+fqdn = "ca-finetune-classifier-dev.<region>.azurecontainerapps.io"
 ```
 
 ## Health checks and restart behavior
@@ -112,6 +112,6 @@ terraform destroy -refresh=false -auto-approve
 |---|---|---|
 | `resource_group_name` | `terraform.tfvars` | `rg-ai-ml-production-labs-dev` |
 | `location` | `terraform.tfvars` | `eastus` |
-| `container_app_name` | `terraform.tfvars` | `ca-finetune-project-classifier-dev` |
+| `container_app_name` | `terraform.tfvars` | `ca-finetune-classifier-dev` |
 | `container_image` | `terraform.tfvars` | (required, no default) |
 | `environment_name` | `terraform.tfvars` | `cae-ai-ml-production-labs-dev` |
