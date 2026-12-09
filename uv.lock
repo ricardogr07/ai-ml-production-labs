@@ -1232,6 +1232,7 @@ dependencies = [
     { name = "opentelemetry-sdk" },
     { name = "production-labs-shared" },
     { name = "pydantic" },
+    { name = "structlog" },
     { name = "uvicorn", extra = ["standard"] },
 ]
 
@@ -1244,6 +1245,7 @@ requires-dist = [
     { name = "opentelemetry-sdk", specifier = ">=1.25" },
     { name = "production-labs-shared", editable = "shared" },
     { name = "pydantic", specifier = ">=2.7" },
+    { name = "structlog", specifier = ">=24.1" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.30" },
 ]
 
